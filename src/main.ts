@@ -30,7 +30,12 @@ export default class OpenHome extends Plugin {
 			new Notice(`Home note not found: ${this.settings.path}`);
 			return;
 		}
-		await this.app.workspace.getLeaf(false).openFile(file);
+		try {
+			await this.app.workspace.getLeaf(false).openFile(file);
+		} catch (error) {
+			console.error("Open Home: could not open the home note", error);
+			new Notice(`Could not open home note: ${file.path}`);
+		}
 	}
 
 	private findHome(): TFile | null {

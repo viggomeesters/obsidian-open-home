@@ -6,10 +6,11 @@ Open Home has one command, **Open home note** (id `open-home:open`), and one set
 | --- | --- |
 | You run the command | The home note opens in the tab you are in. Other tabs are untouched; Back returns to the note that was there. |
 | The focus is in a sidebar | The note opens in the tab you last used in the main area. |
-| The active tab is pinned | Obsidian opens the note in a new tab next to it; the pinned tab keeps its note. |
+| The active tab is pinned | Obsidian opens the note in a new tab; the pinned tab keeps its note. |
 | The home note is already in the active tab | Nothing changes. |
-| The note does not exist, or the path is a folder | A notice *Home note not found: …*. Nothing is created and no tab changes. |
+| The note does not exist, or the path is a folder without a note of that name next to it | A notice *Home note not found: …*. Nothing is created and no tab changes. |
 | The path has no `.md` | The path is tried as typed, then with `.md`: `HOME` finds `HOME.md`. |
+| The path differs in capitals | Not found: `home.md` is not `HOME.md`. |
 | The setting is empty | `HOME.md`. |
 
 The plugin does nothing when Obsidian starts and sets no hotkey.

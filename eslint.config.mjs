@@ -8,13 +8,8 @@ export default defineConfig([
 	...obsidianmd.configs.recommended,
 	{ languageOptions: { parserOptions: { projectService: { allowDefaultProject: ["eslint.config.*"] } } } },
 	{
-		// Tests are not shipped; node:test registers each test(...) without an await,
-		// and outside Obsidian the moment that the obsidian package depends on is imported directly.
+		// Tests are not shipped; node:test registers each test(...) without an await.
 		files: ["test/**/*.ts"],
-		rules: {
-			"@typescript-eslint/no-floating-promises": "off",
-			"@typescript-eslint/no-restricted-imports": "off",
-			"import/no-extraneous-dependencies": "off",
-		},
+		rules: { "@typescript-eslint/no-floating-promises": "off" },
 	},
 ]);

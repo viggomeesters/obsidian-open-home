@@ -24,9 +24,9 @@ test("a path with .md is looked up as typed only", () => {
 
 test("a path without .md is tried as typed, then as a note", () => {
 	assert.deepEqual(homeCandidates("HOME"), ["HOME", "HOME.md"]);
-	assert.deepEqual(homeCandidates("boards/work.canvas"), [
-		"boards/work.canvas",
-		"boards/work.canvas.md",
+	assert.deepEqual(homeCandidates("notes/start"), [
+		"notes/start",
+		"notes/start.md",
 	]);
 });
 
