@@ -1,0 +1,10 @@
+# Changelog
+
+All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+### Added
+
+- Command **Open home note** (`open-home:open`): opens the home note in the active tab and leaves the other tabs alone; a notice when the note does not exist (#1).
+- Setting **Home note**: the path of the note, `HOME.md` by default (#1).
