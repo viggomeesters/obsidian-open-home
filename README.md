@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  An Obsidian plugin with one command and one setting: nothing opens by itself, and nothing else to configure.
+  An Obsidian plugin with one command and one setting. Your home note is any note you choose, like the dashboard shown here; the plugin only takes you to it.
 </p>
 
 <p align="center">

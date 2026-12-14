@@ -1,6 +1,6 @@
 # Contributing
 
-Open an issue first for anything larger than a small fix, so we can agree on the approach.
+Open an issue first for anything larger than a small fix, so we can agree on the approach. Everyone taking part follows the [code of conduct](CODE_OF_CONDUCT.md).
 
 ## Check
 
@@ -23,7 +23,7 @@ GitHub Actions is not in use for this repository. After pushing a branch, the ma
 ./scripts/ci-local.sh
 ```
 
-It clones the pushed commit into `~/.cache/obsidian-open-home/ci/`, runs `./scripts/check.sh` there and reports the result on the commit as the status `ci/local`. A pull request merges only when its head commit has that status green. The script runs the commit's own code on the maintainer's machine, so it only accepts the head of a branch in this repository.
+It clones the pushed commit into `~/.cache/obsidian-open-home/ci/`, runs `./scripts/check.sh` there and reports the result on the commit as the status `ci/local`. A pull request merges only when its head commit has that status green. The script runs the commit's own code on the maintainer's machine, so it only accepts the head of a branch in this repository. A pull request from a fork is read by the maintainer first, then pushed to a branch here and checked.
 
 ## Rules
 
