@@ -13,7 +13,7 @@ Open Home has one command, **Open home note** (id `open-home:open`), and one set
 | The path differs in capitals | Not found: `home.md` is not `HOME.md`. |
 | The setting is empty | `HOME.md`. |
 
-The plugin does nothing when Obsidian starts and sets no hotkey.
+The plugin does nothing when Obsidian starts and sets no hotkey. It needs Obsidian 1.15.1 or later: that is the version it is tested on.
 
 ## Reading view or editing view
 

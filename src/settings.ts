@@ -1,7 +1,7 @@
 import {
 	PluginSettingTab,
-	Setting,
 	type App,
+	type Setting,
 	type SettingDefinitionItem,
 } from "obsidian";
 import { cleanHomePath, DEFAULT_HOME_PATH } from "./home.ts";
@@ -18,10 +18,7 @@ const PATH_NAME = "Home note";
 const PATH_DESC =
 	"Path of the note to open, from the vault root, for example HOME.md or notes/start.md. Empty: HOME.md.";
 
-/**
- * Obsidian 1.13 and later draw the tab from getSettingDefinitions(), which
- * also puts the setting in the settings search; older versions call display().
- */
+/** One row, drawn from getSettingDefinitions() so it is in the settings search too. */
 export class OpenHomeSettingTab extends PluginSettingTab {
 	constructor(
 		app: App,
@@ -34,14 +31,6 @@ export class OpenHomeSettingTab extends PluginSettingTab {
 		return [
 			{ name: PATH_NAME, desc: PATH_DESC, render: (s) => this.pathField(s) },
 		];
-	}
-
-	/** Before Obsidian 1.13 only. */
-	display(): void {
-		this.containerEl.empty();
-		this.pathField(
-			new Setting(this.containerEl).setName(PATH_NAME).setDesc(PATH_DESC),
-		);
 	}
 
 	private pathField(setting: Setting): void {

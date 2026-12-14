@@ -8,3 +8,4 @@ All notable changes to this project are documented here. The format follows [Kee
 
 - Command **Open home note** (`open-home:open`): opens the home note in the active tab and leaves the other tabs alone; a notice when the note does not exist (#1).
 - Setting **Home note**: the path of the note, `HOME.md` by default (#1).
+- Needs Obsidian 1.15.1 or later, the version it is tested on (#11).
