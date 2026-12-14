@@ -1,6 +1,6 @@
 # Screenshots
 
-The images in `docs/images/` are captures of the running plugin in a test vault with made-up notes, never of a personal vault.
+The images in `docs/images/` are captures of the running plugin in a demo vault with made-up notes, never of a personal vault.
 
 | Image | Shows |
 | --- | --- |
@@ -16,9 +16,12 @@ google-chrome-stable --headless=new --hide-scrollbars --window-size=1280,640 --s
 
 ## Make them again
 
-1. Build the plugin, copy `main.js` and `manifest.json` into the test vault's `.obsidian/plugins/open-home/` and enable it there. The vault needs a `HOME.md` and two other notes. The tiles of the dashboard in `home.png` come from the test vault's own CSS snippets, not from this plugin.
+1. Make an empty vault with a neutral name (it shows in the images) and copy the notes of [`docs/demo-vault/`](demo-vault/) into it. Build the plugin, copy `main.js` and `manifest.json` into the vault's `.obsidian/plugins/open-home/` and enable it. Use the default theme and no other plugins.
 2. Start Obsidian on that vault with `--remote-debugging-port=<port>` (add `--ozone-platform=headless` and an own `--user-data-dir` to keep it off the desktop).
-3. Through the DevTools protocol: open two notes in their own tabs and a third in the active tab, open the command palette and type `open home note`, and capture the top 1200 × 560 px at scale 2 (`Emulation.setDeviceMetricsOverride`, then `Page.captureScreenshot`) for `command.png`. Choose the command and capture again for `home.png`.
-4. Open *Settings → Open Home* and capture the row of the setting for `setting.png`.
+3. Run:
 
-Look at the images before committing them: only made-up notes, no names or paths of your own.
+```bash
+node scripts/screenshots.mjs <port>
+```
+
+The script arranges three tabs, runs the command from the command palette and captures the three images over the DevTools protocol. It changes no note and no setting, but it rearranges the open tabs. Look at the images before committing them.

@@ -41,16 +41,22 @@
       </g>
       <text x="434" y="39" font-size="17" font-weight="700" fill="#f2f5fa">HOME</text>
       <!-- note -->
-      <text x="40" y="112" font-size="30" font-weight="700" fill="#f2f5fa">Dashboard</text>
-      <rect x="40" y="130" width="568" height="1.5" fill="#343944"/>
-      <g>
-        <rect x="40" y="156" width="176" height="118" rx="12" fill="#3b526e"/>
-        <rect x="236" y="156" width="176" height="118" rx="12" fill="#5e513a"/>
-        <rect x="432" y="156" width="176" height="118" rx="12" fill="#3d5a4e"/>
-        <text x="128" y="224" font-size="19" font-weight="700" fill="#f2f5fa" text-anchor="middle">Inbox</text>
-        <text x="324" y="224" font-size="19" font-weight="700" fill="#f2f5fa" text-anchor="middle">Daily</text>
-        <text x="520" y="224" font-size="19" font-weight="700" fill="#f2f5fa" text-anchor="middle">Projects</text>
+      <text x="40" y="108" font-size="30" font-weight="700" fill="#f2f5fa">HOME</text>
+      <text x="40" y="156" font-size="21" font-weight="700" fill="#dfe4ee">Today</text>
+      <g font-size="18" fill="#a99cf5">
+        <circle cx="50" cy="183" r="3" fill="#8691a6"/>
+        <text x="66" y="189" text-decoration="underline">Meeting notes</text>
+        <circle cx="50" cy="213" r="3" fill="#8691a6"/>
+        <text x="66" y="219" text-decoration="underline">Journal for today</text>
       </g>
+      <text x="340" y="156" font-size="21" font-weight="700" fill="#dfe4ee">Projects</text>
+      <g font-size="18" fill="#a99cf5">
+        <circle cx="350" cy="183" r="3" fill="#8691a6"/>
+        <text x="366" y="189" text-decoration="underline">Garden shed</text>
+        <circle cx="350" cy="213" r="3" fill="#8691a6"/>
+        <text x="366" y="219" text-decoration="underline">Trip to Lisbon</text>
+      </g>
+      <rect x="40" y="262" width="568" height="1.5" fill="#343944"/>
       <!-- command -->
       <g transform="translate(40,318)">
         <rect width="568" height="92" rx="14" fill="#2b2f37" stroke="#4a5263" stroke-width="2"/>

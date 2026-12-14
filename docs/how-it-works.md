@@ -13,13 +13,13 @@ Open Home has one command, **Open home note** (id `open-home:open`), and one set
 | The path differs in capitals | Not found: `home.md` is not `HOME.md`. |
 | The setting is empty | `HOME.md`. |
 
-The plugin does nothing when Obsidian starts and sets no hotkey.
+The plugin does nothing when Obsidian starts and sets no hotkey. It needs Obsidian 1.15.1 or later: that is the version it is tested on.
 
 ## Reading view or editing view
 
 The plugin does not choose a view. The note opens in the view the tab already has; a new tab uses your default from *Settings → Editor*.
 
-To always see the home note in reading view, let the note say so itself, with a plugin that sets the view from a note's properties. In the test vault `HOME.md` has `obsidianUIMode: preview` and the plugin *Force note view mode* is on: the home note then opens in reading view and the next note in that tab is back in the editing view. Without such a plugin the home note opens in whatever view the tab was in.
+To always see the home note in reading view, let the note say so itself, with a plugin that sets the view from a note's properties. For example, with `obsidianUIMode: preview` in the properties of `HOME.md` and the plugin *Force note view mode* on, the home note opens in reading view and the next note in that tab is back in the editing view (tested that way). Without such a plugin the home note opens in whatever view the tab was in.
 
 ## Coming from the Homepage plugin
 

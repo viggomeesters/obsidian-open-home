@@ -3,16 +3,16 @@
 </p>
 
 <p align="center">
-  An Obsidian plugin with one command and one setting. Your home note is any note you choose, like the dashboard shown here; the plugin only takes you to it.
+  An Obsidian plugin with one command and one setting. Your home note is any note you choose; the plugin only takes you to it.
 </p>
 
 <p align="center">
   <a href="#get-started"><strong>Get started</strong></a> · <a href="docs/how-it-works.md">How it works</a>
 </p>
 
-![Obsidian with three tabs: two notes stay open and the third, active tab now shows the home note, a dashboard with tiles for Inbox, Daily, Dossiers, Contacten and Systeem](docs/images/home.png)
+![Obsidian with three tabs: Meeting notes and Reading list stay open and the third, active tab now shows the home note, a short list of links](docs/images/home.png)
 
-> Version 0.1.0, not released yet: install it from source ([Get started](#get-started)). Tested on desktop (Linux, Obsidian 1.15.1); not tested on mobile.
+> Version 0.1.0, not released yet: install it from source ([Get started](#get-started)). Needs Obsidian 1.15.1 or later. Tested on desktop (Linux, Obsidian 1.15.1); not tested on mobile.
 
 ## See it
 
