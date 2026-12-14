@@ -1,6 +1,14 @@
-# Open Home
+<p align="center">
+  <img src="assets/hero.png" alt="Open Home. One key takes you to your home note. Your other tabs stay open. A window with three tabs: two notes stay open and the active tab shows the home note, under it the command Open Home: Open home note" width="100%">
+</p>
 
-Open your home note in the active tab with one command.
+<p align="center">
+  An Obsidian plugin with one command and one setting: nothing opens by itself, and nothing else to configure.
+</p>
+
+<p align="center">
+  <a href="#get-started"><strong>Get started</strong></a> · <a href="docs/how-it-works.md">How it works</a>
+</p>
 
 ![Obsidian with three tabs: two notes stay open and the third, active tab now shows the home note, a dashboard with tiles for Inbox, Daily, Dossiers, Contacten and Systeem](docs/images/home.png)
 
@@ -48,4 +56,4 @@ Version 0.1.0 is the first version and has no release yet; see the [changelog](C
 
 No network access and no telemetry. The plugin reads its own setting and opens the note you chose. It writes nothing but that setting.
 
-[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT license](LICENSE)
+[Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [MIT license](LICENSE)
