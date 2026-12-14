@@ -5,7 +5,7 @@
 //
 // It talks to Obsidian over the DevTools protocol: arranges three tabs, runs
 // the command from the command palette and captures home.png, command.png and
-// setting.png. It changes no note and no setting.
+// setting.png. It changes no note and no setting; it does rearrange the open tabs.
 import { writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -105,7 +105,10 @@ await main.run(`
 	input.value = "open home note";
 	input.dispatchEvent(new Event("input", { bubbles: true }));
 	await sleep(500);
-`);
+	return document.querySelector(".suggestion-item.is-selected")?.innerText;
+`).then((selected) => {
+	if (!selected?.includes("Open home note")) throw new Error(`the palette selected ${selected}`);
+});
 await main.capture("command.png");
 
 const opened = await main.run(`

@@ -34,4 +34,4 @@ It clones the pushed commit into `~/.cache/obsidian-open-home/ci/`, runs `./scri
 
 ## Screenshots
 
-The images in `docs/images/` are real captures from a test vault with made-up notes; see [docs/screenshots.md](docs/screenshots.md) to make them again.
+The images in `docs/images/` are real captures from the demo vault in `docs/demo-vault/`, with made-up notes; see [docs/screenshots.md](docs/screenshots.md) to make them again.

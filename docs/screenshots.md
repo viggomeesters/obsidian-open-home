@@ -16,7 +16,7 @@ google-chrome-stable --headless=new --hide-scrollbars --window-size=1280,640 --s
 
 ## Make them again
 
-1. Make an empty vault and copy the notes of [`docs/demo-vault/`](demo-vault/) into it. Build the plugin, copy `main.js` and `manifest.json` into the vault's `.obsidian/plugins/open-home/` and enable it. Use the default theme and no other plugins.
+1. Make an empty vault with a neutral name (it shows in the images) and copy the notes of [`docs/demo-vault/`](demo-vault/) into it. Build the plugin, copy `main.js` and `manifest.json` into the vault's `.obsidian/plugins/open-home/` and enable it. Use the default theme and no other plugins.
 2. Start Obsidian on that vault with `--remote-debugging-port=<port>` (add `--ozone-platform=headless` and an own `--user-data-dir` to keep it off the desktop).
 3. Run:
 
@@ -24,4 +24,4 @@ google-chrome-stable --headless=new --hide-scrollbars --window-size=1280,640 --s
 node scripts/screenshots.mjs <port>
 ```
 
-The script arranges three tabs, runs the command from the command palette and captures the three images over the DevTools protocol. It changes no note and no setting. Look at the images before committing them.
+The script arranges three tabs, runs the command from the command palette and captures the three images over the DevTools protocol. It changes no note and no setting, but it rearranges the open tabs. Look at the images before committing them.
