@@ -9,8 +9,8 @@ GitHub Actions is not in use, so a release is built locally from a clean clone o
 3. Release:
 
 ```bash
-./scripts/release-local.sh 0.1.0 --dry-run   # everything except tagging and publishing
-./scripts/release-local.sh 0.1.0
+./scripts/release-local.sh <version> --dry-run   # everything except tagging and publishing
+./scripts/release-local.sh <version>
 ```
 
 The script clones `origin/main` into `~/.cache/obsidian-open-home/release/`, checks that `manifest.json` has that version and `CHANGELOG.md` a section for it, runs `scripts/check.sh`, writes `SHA256SUMS.txt`, tags (exactly the version, no `v`) and pushes the tag, creates the release with `main.js`, `manifest.json` and the checksums, and reads it back with `scripts/check.sh --release`. Nothing from your working tree is published, and there is no build attestation. If publishing fails after the tag was pushed, the script removes the tag and any draft, so it can be run again; once a release exists it stays as it is and a fix gets a new version.

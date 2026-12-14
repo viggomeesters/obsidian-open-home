@@ -35,7 +35,7 @@ You have one note you keep going back to: a dashboard, an index, a start page. Y
 ## Get started
 
 1. Download `main.js` and `manifest.json` from the [latest release](https://github.com/viggomeesters/obsidian-open-home/releases/latest).
-2. Put them in `<your vault>/.obsidian/plugins/open-home/` and turn on **Open Home** under *Settings → Community plugins*.
+2. Create the folder `<your vault>/.obsidian/plugins/open-home/`, put both files in it, restart Obsidian and turn on **Open Home** under *Settings → Community plugins*.
 3. Give the command a hotkey: *Settings → Hotkeys*, search for **Open Home** and press the keys you want, for example Cmd/Ctrl+Shift+H.
 
 The plugin sets no hotkey by itself. The id of the command is `open-home:open`; in `.obsidian/hotkeys.json` that is the key to put a hotkey on.
