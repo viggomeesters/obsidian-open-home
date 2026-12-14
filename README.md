@@ -7,12 +7,12 @@
 </p>
 
 <p align="center">
-  <a href="#get-started"><strong>Get started</strong></a> · <a href="docs/how-it-works.md">How it works</a>
+  <a href="https://github.com/viggomeesters/obsidian-open-home/releases/latest"><strong>Download the latest release</strong></a> · <a href="#get-started">Get started</a> · <a href="docs/how-it-works.md">How it works</a>
 </p>
 
 ![Obsidian with three tabs: Meeting notes and Reading list stay open and the third, active tab now shows the home note, a short list of links](docs/images/home.png)
 
-> Version 0.1.0, not released yet: install it from source ([Get started](#get-started)). Needs Obsidian 1.15.1 or later. Tested on desktop (Linux, Obsidian 1.15.1); not tested on mobile.
+> Install it by hand from the [latest release](https://github.com/viggomeesters/obsidian-open-home/releases/latest) ([Get started](#get-started)); it is not in the community plugin list. Needs Obsidian 1.15.1 or later. Tested on desktop (Linux, Obsidian 1.15.1); not tested on mobile.
 
 ## See it
 
@@ -34,8 +34,8 @@ You have one note you keep going back to: a dashboard, an index, a start page. Y
 
 ## Get started
 
-1. Build the plugin: `npm ci && npm run build`.
-2. Copy `main.js` and `manifest.json` to `<your vault>/.obsidian/plugins/open-home/` and turn on **Open Home** under *Settings → Community plugins*.
+1. Download `main.js` and `manifest.json` from the [latest release](https://github.com/viggomeesters/obsidian-open-home/releases/latest).
+2. Put them in `<your vault>/.obsidian/plugins/open-home/` and turn on **Open Home** under *Settings → Community plugins*.
 3. Give the command a hotkey: *Settings → Hotkeys*, search for **Open Home** and press the keys you want, for example Cmd/Ctrl+Shift+H.
 
 The plugin sets no hotkey by itself. The id of the command is `open-home:open`; in `.obsidian/hotkeys.json` that is the key to put a hotkey on.
@@ -52,7 +52,7 @@ The command looks up the path from the setting and opens that file in the tab yo
 
 ## Status and privacy
 
-Version 0.1.0 is the first version and has no release yet; see the [changelog](CHANGELOG.md).
+Version 0.1.0 is the first release; see the [changelog](CHANGELOG.md). To build it yourself, see [Contributing](CONTRIBUTING.md).
 
 No network access and no telemetry. The plugin reads its own setting and opens the note you chose. It writes nothing but that setting.
 
