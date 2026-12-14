@@ -1,0 +1,23 @@
+name: Bug
+description: Something does not work as described
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what happened instead. Use invented names; do not paste private notes.
+    validations:
+      required: true
+  - type: input
+    id: path
+    attributes:
+      label: Home note setting
+      description: The value under Settings → Open Home, with invented names if needed.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Plugin version (Settings → Community plugins), your Obsidian version and your system.
+    validations:
+      required: true

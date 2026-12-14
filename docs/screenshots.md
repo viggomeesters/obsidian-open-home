@@ -8,6 +8,12 @@ The images in `docs/images/` are captures of the running plugin in a test vault 
 | `command.png` | The command palette with **Open Home: Open home note** |
 | `setting.png` | The **Home note** setting |
 
+The hero at the top of the README is a drawing, not a capture: `assets/hero.svg`, rendered to `assets/hero.png` at 1280 × 640 with
+
+```bash
+google-chrome-stable --headless=new --hide-scrollbars --window-size=1280,640 --screenshot=assets/hero.png assets/hero.svg
+```
+
 ## Make them again
 
 1. Build the plugin, copy `main.js` and `manifest.json` into the test vault's `.obsidian/plugins/open-home/` and enable it there. The vault needs a `HOME.md` and two other notes. The tiles of the dashboard in `home.png` come from the test vault's own CSS snippets, not from this plugin.

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15171c"/>
+      <stop offset="1" stop-color="#1c2230"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7fb4f5"/>
+      <stop offset="1" stop-color="#6fd0a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="1210" cy="50" r="150" fill="#7fb4f5" opacity="0.07"/>
+  <circle cx="60" cy="620" r="110" fill="#6fd0a8" opacity="0.07"/>
+
+  <g font-family="Helvetica, Arial, 'Liberation Sans', sans-serif">
+    <!-- Title block -->
+    <g transform="translate(72,150)" fill="none" stroke="url(#accent)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 34 L36 6 L68 34"/>
+      <path d="M14 28 V62 H58 V28"/>
+      <path d="M29 62 V44 H43 V62"/>
+    </g>
+    <text x="72" y="300" font-size="68" font-weight="700" fill="#f2f5fa">Open Home</text>
+    <text x="74" y="352" font-size="26" fill="#c3cad8">One key takes you to your</text>
+    <text x="74" y="388" font-size="26" fill="#c3cad8">home note. Your other tabs</text>
+    <text x="74" y="424" font-size="26" fill="#c3cad8">stay open.</text>
+    <text x="74" y="482" font-size="19" fill="#8691a6">A plugin for Obsidian</text>
+
+    <!-- Product shape: a window with three tabs, the active one showing the home note -->
+    <g transform="translate(560,96)">
+      <rect width="648" height="448" rx="16" fill="#22252b" stroke="#343944" stroke-width="2"/>
+      <path d="M0 16 a16 16 0 0 1 16 -16 h616 a16 16 0 0 1 16 16 v40 h-648 z" fill="#1a1c21"/>
+      <!-- tabs -->
+      <text x="34" y="36" font-size="17" fill="#8691a6">Meeting notes</text>
+      <rect x="196" y="18" width="1.5" height="22" fill="#343944"/>
+      <text x="222" y="36" font-size="17" fill="#8691a6">Reading list</text>
+      <path d="M384 56 v-34 a12 12 0 0 1 12 -12 h156 a12 12 0 0 1 12 12 v34 z" fill="#3b526e"/>
+      <g transform="translate(404,22)" fill="none" stroke="#f2f5fa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1 10 L10 2 L19 10"/>
+        <path d="M4 8.5 V18 H16 V8.5"/>
+      </g>
+      <text x="434" y="39" font-size="17" font-weight="700" fill="#f2f5fa">HOME</text>
+      <!-- note -->
+      <text x="40" y="112" font-size="30" font-weight="700" fill="#f2f5fa">Dashboard</text>
+      <rect x="40" y="130" width="568" height="1.5" fill="#343944"/>
+      <g>
+        <rect x="40" y="156" width="176" height="118" rx="12" fill="#3b526e"/>
+        <rect x="236" y="156" width="176" height="118" rx="12" fill="#5e513a"/>
+        <rect x="432" y="156" width="176" height="118" rx="12" fill="#3d5a4e"/>
+        <text x="128" y="224" font-size="19" font-weight="700" fill="#f2f5fa" text-anchor="middle">Inbox</text>
+        <text x="324" y="224" font-size="19" font-weight="700" fill="#f2f5fa" text-anchor="middle">Daily</text>
+        <text x="520" y="224" font-size="19" font-weight="700" fill="#f2f5fa" text-anchor="middle">Projects</text>
+      </g>
+      <!-- command -->
+      <g transform="translate(40,318)">
+        <rect width="568" height="92" rx="14" fill="#2b2f37" stroke="#4a5263" stroke-width="2"/>
+        <rect x="18" y="20" width="532" height="52" rx="8" fill="#3a3f49"/>
+        <text x="38" y="54" font-size="21" fill="#f2f5fa"><tspan font-weight="700">Open Home</tspan>: Open home note</text>
+        <g transform="translate(408,32)" font-size="15" fill="#c3cad8" text-anchor="middle">
+          <rect width="124" height="28" rx="14" fill="#22252b"/>
+          <text x="62" y="20">your hotkey</text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
