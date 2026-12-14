@@ -11,6 +11,8 @@ npm ci
 ./scripts/check.sh
 ```
 
+The check builds `main.js`; `npm run build` does only that.
+
 Enable the pre-push hook once per clone so the check runs before every push:
 
 ```bash

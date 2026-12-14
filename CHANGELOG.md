@@ -4,6 +4,8 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-14
+
 ### Added
 
 - Command **Open home note** (`open-home:open`): opens the home note in the active tab and leaves the other tabs alone; a notice when the note does not exist (#1).

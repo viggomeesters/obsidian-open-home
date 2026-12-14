@@ -6,7 +6,7 @@ Report a security problem privately through GitHub's **Report a vulnerability** 
 
 ## Supported versions
 
-The plugin has no release yet. Once it has, only the latest release is supported.
+Only the latest release is supported.
 
 ## What the plugin touches
 
