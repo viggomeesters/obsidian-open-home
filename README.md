@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.png" alt="Open Home. One key takes you to your home note. Your other tabs stay open. A window with three tabs: two notes stay open and the active tab shows the home note, under it the command Open Home: Open home note" width="100%">
+  <img src="assets/hero.png" alt="Open Home. One key takes you to your home note. Your other tabs stay open. A window with three tabs: two notes stay open and the active tab shows the home note, under it the command Open Home: Open in the active tab" width="100%">
 </p>
 
 <p align="center">
@@ -7,18 +7,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/viggomeesters/obsidian-open-home/releases/latest"><strong>Download the latest release</strong></a> · <a href="#get-started">Get started</a> · <a href="docs/how-it-works.md">How it works</a>
+  <a href="https://community.obsidian.md/plugins/open-home"><strong>Open Home in the community directory</strong></a> · <a href="#get-started">Get started</a> · <a href="docs/how-it-works.md">How it works</a>
 </p>
 
 ![Obsidian with three tabs: Meeting notes and Reading list stay open and the third, active tab now shows the home note, a short list of links](docs/images/home.png)
 
-> Install it by hand from the [latest release](https://github.com/viggomeesters/obsidian-open-home/releases/latest) ([Get started](#get-started)); it is not in the community plugin list. Needs Obsidian 1.15.1 or later. Tested on desktop (Linux, Obsidian 1.15.1); not tested on mobile.
+> Install it from Obsidian's community plugins: search for **Open Home**, or see its [page in the community directory](https://community.obsidian.md/plugins/open-home) ([Get started](#get-started)). Needs Obsidian 1.15.1 or later. Tested on desktop (Linux, Obsidian 1.15.1); not tested on mobile.
 
 ## See it
 
-![The command palette with the one command of the plugin: Open Home: Open home note](docs/images/command.png)
+![The command palette with the one command of the plugin: Open Home: Open in the active tab](docs/images/command.png)
 
-Run **Open Home: Open home note** from the command palette, or put it on a hotkey. The tab you are in shows the home note; the other tabs stay as they are.
+Run **Open Home: Open in the active tab** from the command palette, or put it on a hotkey. The tab you are in shows the home note; the other tabs stay as they are.
 
 ![The one setting, Home note, with the path HOME.md](docs/images/setting.png)
 
@@ -34,9 +34,11 @@ You have one note you keep going back to: a dashboard, an index, a start page. Y
 
 ## Get started
 
-1. Download `main.js` and `manifest.json` from the [latest release](https://github.com/viggomeesters/obsidian-open-home/releases/latest).
-2. Create the folder `<your vault>/.obsidian/plugins/open-home/`, put both files in it, restart Obsidian and turn on **Open Home** under *Settings → Community plugins*.
+1. In Obsidian, open *Settings → Community plugins* and choose **Browse**.
+2. Search for **Open Home**, choose **Install** and then **Enable**. The plugin has a [page in the community directory](https://community.obsidian.md/plugins/open-home) too.
 3. Give the command a hotkey: *Settings → Hotkeys*, search for **Open Home** and press the keys you want, for example Cmd/Ctrl+Shift+H.
+
+To install by hand instead: put `main.js` and `manifest.json` from the [latest release](https://github.com/viggomeesters/obsidian-open-home/releases/latest) in `<your vault>/.obsidian/plugins/open-home/`, restart Obsidian and turn the plugin on under *Settings → Community plugins*.
 
 The plugin sets no hotkey by itself. The id of the command is `open-home:open`; in `.obsidian/hotkeys.json` that is the key to put a hotkey on.
 
@@ -52,7 +54,7 @@ The command looks up the path from the setting and opens that file in the tab yo
 
 ## Status and privacy
 
-Version 0.1.0 is the first release; see the [changelog](CHANGELOG.md). To build it yourself, see [Contributing](CONTRIBUTING.md).
+Version 0.1.0 was the first release; the [changelog](CHANGELOG.md) lists what changed since. To build it yourself, see [Contributing](CONTRIBUTING.md).
 
 No network access and no telemetry. The plugin reads its own setting and opens the note you chose. It writes nothing but that setting.
 

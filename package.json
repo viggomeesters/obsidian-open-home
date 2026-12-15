@@ -1,6 +1,6 @@
 {
 	"name": "obsidian-open-home",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"private": true,
 	"description": "Open your home note in the active tab with one command.",
 	"license": "MIT",

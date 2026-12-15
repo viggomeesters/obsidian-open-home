@@ -4,6 +4,13 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-15
+
+### Changed
+
+- The command is now named **Open in the active tab**; the palette shows it as "Open Home: Open in the active tab". Its id `open-home:open` is the same, so hotkeys keep working (#17).
+- The README gives the community plugin directory as the way to install (#17).
+
 ## [0.1.0] - 2026-12-14
 
 ### Added

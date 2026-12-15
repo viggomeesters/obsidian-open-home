@@ -1,6 +1,6 @@
 # How it works
 
-Open Home has one command, **Open home note** (id `open-home:open`), and one setting, **Home note** (default `HOME.md`).
+Open Home has one command, **Open in the active tab** (id `open-home:open`), and one setting, **Home note** (default `HOME.md`).
 
 | Situation | What happens |
 | --- | --- |

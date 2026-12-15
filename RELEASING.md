@@ -19,4 +19,4 @@ Verify downloaded assets with `shasum -a 256 -c SHA256SUMS.txt`.
 
 ## Community plugins
 
-Submitting to the community directory is a separate decision of the maintainer, after `./scripts/check.sh --release` is green and the id `open-home` is still free.
+The plugin is listed in the community directory: [community.obsidian.md/plugins/open-home](https://community.obsidian.md/plugins/open-home). The directory reads new versions from the releases of this repository, so a release needs no new submission.
