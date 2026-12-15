@@ -1,7 +1,7 @@
 {
   "id": "open-home",
   "name": "Open Home",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minAppVersion": "1.15.1",
   "description": "Open your home note in the active tab with one command.",
   "author": "viggomeesters",

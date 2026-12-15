@@ -14,7 +14,7 @@ export default class OpenHome extends Plugin {
 		this.addSettingTab(new OpenHomeSettingTab(this.app, this));
 		this.addCommand({
 			id: "open",
-			name: "Open home note",
+			name: "Open in the active tab",
 			callback: () => void this.openHome(),
 		});
 	}

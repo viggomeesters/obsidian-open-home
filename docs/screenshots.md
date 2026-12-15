@@ -5,7 +5,7 @@ The images in `docs/images/` are captures of the running plugin in a demo vault 
 | Image | Shows |
 | --- | --- |
 | `home.png` | Three tabs after the command ran in the third: it shows the home note, the other two kept theirs |
-| `command.png` | The command palette with **Open Home: Open home note** |
+| `command.png` | The command palette with **Open Home: Open in the active tab** |
 | `setting.png` | The **Home note** setting |
 
 The hero at the top of the README is a drawing, not a capture: `assets/hero.svg`, rendered to `assets/hero.png` at 1280 × 640 with

@@ -102,12 +102,12 @@ await main.run(`
 	app.commands.executeCommandById("command-palette:open");
 	await sleep(500);
 	const input = document.querySelector(".prompt-input");
-	input.value = "open home note";
+	input.value = "open in the active tab";
 	input.dispatchEvent(new Event("input", { bubbles: true }));
 	await sleep(500);
 	return document.querySelector(".suggestion-item.is-selected")?.innerText;
 `).then((selected) => {
-	if (!selected?.includes("Open home note")) throw new Error(`the palette selected ${selected}`);
+	if (!selected?.includes("Open in the active tab")) throw new Error(`the palette selected ${selected}`);
 });
 await main.capture("command.png");
 
